@@ -22,8 +22,8 @@ V.1.0.8 : This version optimized it! (By adding values to equal the text and pri
 
 V.1.0.9 : Skipped because *V.1.1.0* is so different that it become *V.1.1.0* instead of *V.1.0.9* .
 
-V.1.1.0 : This version Completely changed the code design! (Instead of being while loops it become def() functions to optimize the code design) This version hade another variant called *GUI*
+V.1.1.0 : This version Completely changed the code design! (Instead of being while loops it become def() functions to optimize the code design) This version hade another variant called *GUI* .
 
-V.1.1.1 : This version does not operate inside of an console anymore thanks to importing *"tkinter"* in the code so it now operates inside of an window!
+V.1.1.1 : This version does not operate inside of an console/terminal anymore thanks to importing *"tkinter"* in the code so it now operates inside of an window!
 
 V.1.1.2 : This version added the exit button and some small changes! This version also removed *nodev* as now its more focused on the gui design then smaller file size!
