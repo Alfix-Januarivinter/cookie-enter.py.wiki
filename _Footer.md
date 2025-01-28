@@ -8,7 +8,7 @@ V.1.0.2 : This version fixed spelling error and Optimized it!
 
 V.1.0.3 : This version Optimized it even more!
 
-V.1.0.4 : This version Optimized it by changing the names of the values! This version hade another variant called *nodev* and that is still to this day the smallest file!
+V.1.0.4 : This version Optimized it by changing the names of the values! This version hade another variant called *nodev* and that is still to this day the smallest file size!
 
 V.1.0.5 Prerelease : This version didn't change much but it added the upgrade option +1'000 that cost 45'000 cookies!
 
