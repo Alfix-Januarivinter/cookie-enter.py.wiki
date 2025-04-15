@@ -26,4 +26,4 @@ V.1.1.0 : This version Completely changed the code design! (Instead of being whi
 
 V.1.1.1 : This version does not operate inside of an console/terminal anymore thanks to importing *"tkinter"* in the code so it now operates inside of an window!
 
-V.1.1.2 : This version added the exit button and some small changes! This version also removed *nodev* as now its more focused on the gui design then smaller file size!
+V.1.1.2 : This version added the exit button and some small changes! This version also removed *nodev* as now its more focused on the gui design then smaller file size! *New* Added .exe file using pyinstaller!
