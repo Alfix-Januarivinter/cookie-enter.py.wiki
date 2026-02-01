@@ -1,0 +1,31 @@
+# Cookie enter versions and changes
+## V1.0.0
+It didn't exist cause it didn't work.
+## V1.0.1
+First usable version of Cookie enter, but it didn't exist on Github
+## V1.0.2
+It fixed spelling errors and simplified values. It was the first version on Github
+## V1.0.3
+It fixed the while true statements cause the old while true relied on values that where useless.
+## V1.0.4
+It changed some names of the values and there was the first nodev version!
+## V1.0.5
+It changed some messages, and added an new input in Upgrades so you choose how many of the upgrades you want to buy!
+It also added the first sandbox version but there wasn't an nodev version.
+## V1.0.6
+Changed some messages, and had an nodev version!
+## V1.0.7
+Added some shortcuts in menu's for example to enter enter mode you can type e or to upgarde you can type u.
+## V1.0.8
+It optimized it by adding strings with the messages for something that has to print the same thing.
+## V1.0.9
+Skipped so it is V1.1.0 instead
+## V1.1.0
+It changed the structure of the program by using functions instead of while loops, and change some messages.
+It didn't have an nodev version or an sandbox version but it had an gui version, that added an messaged at every menu so you don't have to look at the code or the controls.
+## V1.1.1
+It used tkinter so it isn't runned in the terminal anymore, instead now in a window.
+## V1.1.2
+Added an exit button and it had an sandbox version.
+## V1.1.3b (PreRelease) 
+Added ascending label button cost and multiplier. You first get 1 ascending multiplier at start and to upgrade it cost 1500, when upgrading your cookies will be reset, you will get 1 ascending multiplier (that stacks with multiplier) and the cost will 2x.
