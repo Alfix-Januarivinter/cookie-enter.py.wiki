@@ -27,8 +27,8 @@ This version made some small changes and Optimization!
 ## V1.0.7 : 
 This version added an shortcut to the different menus! Enter = E  Upgrade = U Exit = Esc
 
-V1.0.8 : 
-## This version optimized it! (By adding values to equal the text and printing it instead of printing the text so that made it take up less space) And made some small changes.
+## V1.0.8 : 
+This version optimized it! (By adding values to equal the text and printing it instead of printing the text so that made it take up less space) And made some small changes.
 
 ## V1.0.9 : 
 Skipped because *V.1.1.0* is so different that it become *V.1.1.0* instead of *V.1.0.9* .
