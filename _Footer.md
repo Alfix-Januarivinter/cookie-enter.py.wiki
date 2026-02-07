@@ -29,3 +29,5 @@ It used tkinter so it isn't runned in the terminal anymore, instead now in a win
 Added an exit button and it had an sandbox version.
 ## V1.1.3b (PreRelease) 
 Added ascending label button cost and multiplier. You first get 1 ascending multiplier at start and to upgrade it cost 1500, when upgrading your cookies will be reset, you will get 1 ascending multiplier (that stacks with multiplier) and the cost will 2x.
+## V1.1.3
+Changed so when you ascend your multiplier will be reset back to 1, and added an 1000 multiplier option.
