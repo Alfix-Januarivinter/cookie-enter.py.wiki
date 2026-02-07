@@ -31,3 +31,5 @@ Added an exit button and it had an sandbox version.
 Added ascending label button cost and multiplier. You first get 1 ascending multiplier at start and to upgrade it cost 1500, when upgrading your cookies will be reset, you will get 1 ascending multiplier (that stacks with multiplier) and the cost will 2x.
 ## V1.1.3
 Changed so when you ascend your multiplier will be reset back to 1, and added an 1000 multiplier option.
+## V1.1.4
+Added saving and loading using json. Fixed status label, and added themes (dark and light mode) and added themes button. Changed the code structure and the file name from cookie.enter.py to cookie-enter.py .
