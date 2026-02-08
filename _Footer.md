@@ -33,3 +33,5 @@ Added ascending label button cost and multiplier. You first get 1 ascending mult
 Changed so when you ascend your multiplier will be reset back to 1, and added an 1000 multiplier option.
 ## V1.1.4
 Added saving and loading using json. Fixed status label, and added themes (dark and light mode) and added themes button. Changed the code structure and the file name from cookie.enter.py to cookie-enter.py .
+## V1.1.5
+Added nerdfont symbols to the labels (For example changed "Cookies: 0" to "Cookies: 0󰆘"). Removed useless text (comments and strings, for example removed "To few cookies!" string)
