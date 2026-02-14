@@ -36,4 +36,12 @@ Added saving and loading using json. Fixed status label, and added themes (dark 
 ## V1.1.5
 Added nerdfont symbols to the labels (For example changed "Cookies: 0" to "Cookies: 0󰆘"). Removed useless text (comments and strings, for example removed "To few cookies!" string)
 ## V1.1.6
-Added custom cookie icon for this application. Added incompatible versions for json file (for easier debugging). Added autosave toggle that autosaves every 20 secounds. Changed buttons: If you don't have enough cookies, the upgrade buttons will turn off and turn grey. If you toggle a toggle button it will turn green. Added help button to those who don't know how to play. Added permanent multiplier so when ascending you will get 1 permanent multiplier that you will keep even after ascending.
+- Added custom cookie icon for this application. 
+
+- Added incompatible versions for json file (for easier debugging). 
+
+- Added autosave toggle that autosaves every 20 secounds. Changed buttons: 
+1. If you don't have enough cookies, the upgrade buttons will turn off and turn grey. 
+1. If you toggle a toggle button it will turn green. Added help button to those who don't know how to play. 
+
+- Added permanent multiplier so when ascending you will get 1 permanent multiplier that you will keep even after ascending.
