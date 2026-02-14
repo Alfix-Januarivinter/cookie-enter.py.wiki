@@ -28,10 +28,12 @@ It used tkinter so it isn't runned in the terminal anymore, instead now in a win
 ## V1.1.2
 Added an exit button and it had an sandbox version.
 ## V1.1.3b (PreRelease) 
-Added ascending label button cost and multiplier. You first get 1 ascending multiplier at start and to upgrade it cost 1500, when upgrading your cookies will be reset, you will get 1 ascending multiplier (that stacks with multiplier) and the cost will 2x. This version and up to version 1.1.5 didn't have real .exe file's they where just a Linux binary in disguise.
+Added ascending label button cost and multiplier. You first get 1 ascending multiplier at start and to upgrade it cost 1500, when upgrading your cookies will be reset, you will get 1 ascending multiplier (that stacks with multiplier) and the cost will 2x. This version and up to version 1.1.6 didn't have real .exe file's they where just a Linux binary in disguise.
 ## V1.1.3
 Changed so when you ascend your multiplier will be reset back to 1, and added an 1000 multiplier option.
 ## V1.1.4
 Added saving and loading using json. Fixed status label, and added themes (dark and light mode) and added themes button. Changed the code structure and the file name from cookie.enter.py to cookie-enter.py .
 ## V1.1.5
 Added nerdfont symbols to the labels (For example changed "Cookies: 0" to "Cookies: 0󰆘"). Removed useless text (comments and strings, for example removed "To few cookies!" string)
+## V1.1.6
+Added custom cookie icon for this application. Added incompatible versions for json file (for easier debugging). Added autosave toggle that autosaves every 20 secounds. Changed buttons: If you don't have enough cookies, the upgrade buttons will turn off and turn grey. If you toggle a toggle button it will turn green. Added help button to those who don't know how to play. Added permanent multiplier so when ascending you will get 1 permanent multiplier that you will keep even after ascending.
