@@ -14,6 +14,6 @@ and you will get 1 ascending multiplier which multiplies with your multiplier!
 
 **Have fun!**
 
-If you encounter any bugs/issues, please contact the developer at [link](https://github.com/Alfix-Januarivinter/cookie-enter.py)
+If you encounter any bugs/issues, please contact the developer at [source](https://github.com/Alfix-Januarivinter/cookie-enter.py)
 
 For controls for versions under 1.1.1 go to [controls](https://github.com/Alfix-Januarivinter/cookie-enter.py/wiki/Controls-for-1.1.0-%E2%80%90-1.0.1)
