@@ -45,3 +45,14 @@ Added nerdfont symbols to the labels (For example changed "Cookies: 0" to "Cooki
 1. If you toggle a toggle button it will turn green. Added help button to those who don't know how to play. 
 
 - Added permanent multiplier so when ascending you will get 1 permanent multiplier that you will keep even after ascending.
+## V1.1.7b
+- Changed the permanent multiplier to a leftover cookies system. (It takes the leftover cookies and divides them and puts them as your multiplier after ascending.
+
+- Added estimated net worth.
+
+- Added max upgrade button.
+
+## V1.1.7b.2 
+- Fixed some labels
+
+- BETA!!!! Sneakpeak into how the upgrade button locking feature will work!
