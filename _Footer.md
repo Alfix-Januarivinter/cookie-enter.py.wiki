@@ -58,3 +58,10 @@ Added nerdfont symbols to the labels (For example changed "Cookies: 0" to "Cooki
 - BETA!!!! Sneakpeak into how the upgrade button locking feature will work!
 
 ## V1.1.7
+- Added upgrade button locking for when you don't have enough cookies to upgrade. 
+- Added CPS (autoclicker). 
+- Added sound for when upgrading and clicking buttons!
+(OBS! know issue: Upgrade buttons is super bugged) 
+
+## V1.1.8
+- Fixed V1.1.8 upgrade buttons issue!
