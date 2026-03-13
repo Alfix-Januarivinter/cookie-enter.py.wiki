@@ -56,3 +56,5 @@ Added nerdfont symbols to the labels (For example changed "Cookies: 0" to "Cooki
 - Fixed some labels
 
 - BETA!!!! Sneakpeak into how the upgrade button locking feature will work!
+
+## V1.1.7
