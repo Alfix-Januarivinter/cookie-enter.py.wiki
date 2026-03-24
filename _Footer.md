@@ -65,3 +65,11 @@ Added nerdfont symbols to the labels (For example changed "Cookies: 0" to "Cooki
 
 ## V1.1.8
 - Fixed V1.1.8 upgrade buttons issue!
+
+## V1.1.8.1
+- Fixed bugs that V1.1.8 didn't fix
+1. Fixed: upgrade cps unlock button is locked even with enough cookies and ascending multiplier until the user manually reopens the window. 
+2. Fixed: the Upgrade cps unlock button isn't yellow when the user can unlock it, while the upgrade multiplier unlock button is yellow in that condition. 
+3. Fixed: the max upgrade cps button reopens the menu while the upgrade multiplier doesn't. There shouldn't be any unessesery reopening menus in this game. 
+4. Fixed: the yellow unlocked upgrade button has a white hover, it should be light yellow.
+
